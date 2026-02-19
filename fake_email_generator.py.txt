@@ -1,0 +1,19 @@
+import random
+
+# Lists of sample first and last names
+first_names = ['John', 'Jane', 'Alex', 'Emily']
+last_names = ['Doe', 'Smith', 'Johnson', 'Brown']
+
+# Domain for fake emails
+domain = 'example.com'
+
+def generate_fake_email():
+    first = random.choice(first_names)
+    last = random.choice(last_names)
+    number = random.randint(10, 999)  # adds random numbers
+    email = f"{first.lower()}.{last.lower()}{number}@{domain}"
+    return email
+
+# Generate multiple emails
+for i in range(5):
+    print(generate_fake_email())
